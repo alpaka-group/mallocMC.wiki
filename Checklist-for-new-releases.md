@@ -9,7 +9,7 @@
  - check if the referenced milestone is correct
  - check if the referenced compare-view is correct
 
-### Doing the release
+### During the release
 * merge all these changes to the `dev` branch
 * merge the `dev` branch into `master` (Using another Pull-request?)
 * draft a new release from the newly merged `master` branch
